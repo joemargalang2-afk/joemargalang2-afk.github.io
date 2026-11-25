@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Joemar Galang | Apps & Games Developer</title>
+  <meta name="description" content="Joemar Galang builds mobile apps, web apps and games for real clients, from government systems to classroom games.">
+  <meta property="og:title" content="Joemar Galang | Apps & Games Developer">
+  <meta property="og:description" content="Mobile apps, web apps and games for real clients.">
+  <meta property="og:image" content="assets/img/sv-taal.webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Colourful background blobs: glass needs something behind it to blur -->
+  <div class="bg" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+  </div>
+
+  <header class="nav glass">
+    <a href="#top" class="logo">JG<span>.</span></a>
+    <nav aria-label="Main">
+      <button class="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+      <ul id="nav-links">
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact" class="btn btn-sm">Hire me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text reveal">
+        <p class="pill glass"><span class="dot"></span> Available for freelance projects</p>
+        <h1>I build <span class="grad">apps</span> and <span class="grad">games</span> for real clients.</h1>
+        <p class="lead">Hi, I'm <strong>Joemar Galang</strong>, a full-stack and mobile developer from Laguna, Philippines. I've built a government case-management app, a disaster-preparedness game and classroom tools that schools actually use.</p>
+        <div class="cta">
+          <a href="#work" class="btn">See my work</a>
+          <a href="#contact" class="btn btn-ghost">Let's talk</a>
+        </div>
+      </div>
+
+      <div class="hero-card glass reveal">
+        <img class="avatar" src="assets/img/profile.webp" alt="Joemar Galang" width="92" height="92">
+        <div class="stats">
+          <div><b>5</b><span>products built</span></div>
+          <div><b>3</b><span>for paying or real clients</span></div>
+          <div><b>65+</b><span>app versions released</span></div>
+        </div>
+        <ul class="stack" aria-label="Main tools">
+          <li>Kotlin</li><li>React</li><li>TypeScript</li><li>Phaser</li><li>Supabase</li><li>Firebase</li><li>PHP</li><li>Gemini AI</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Selected work</p>
+        <h2>Projects that shipped to real people</h2>
+      </div>
+
+      <!-- UNLAD -->
+      <article class="project glass reveal" id="unlad">
+        <div class="project-info">
+          <div class="tags"><span class="tag tag-client">Client project</span><span class="tag">Android app</span></div>
+          <h3>UNLAD</h3>
+          <p class="sub">Case-management app for a municipal government</p>
+          <p>An offline-first Android app that helps a local government in Quezon Province track and support families leaving a national aid program. Requests move between <strong>8 roles</strong>, from intake and case work to approval and delivery, with chat, reports and full audit history.</p>
+          <ul class="results">
+            <li>Used by government staff, with <strong>65+ versions released</strong></li>
+            <li>Works without internet and syncs when back online</li>
+            <li>I now lead development, releases and the repository</li>
+          </ul>
+          <p class="tech">Kotlin · Jetpack Compose · MVVM · Supabase (Postgres, Edge Functions) · Firebase</p>
+        </div>
+
+        <div class="project-media unlad-media">
+          <div class="privacy glass-soft" role="note">
+            <span class="lock"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+            <div>
+              <b>Why no real screenshots?</b>
+              <p>This app holds personal information about real families who receive government aid. To protect them under the Data Privacy Act of 2012, I don't show the real app. The screens here are <strong>mockups with made-up data</strong> that show how it works.</p>
+            </div>
+          </div>
+          <div class="phones">
+            <div class="phone" aria-label="Mockup: request status screen with sample data">
+              <div class="ph-head teal">
+                <small>Case Worker</small>
+                <b>Request REF-0000-DEMO</b>
+              </div>
+              <div class="ph-body">
+                <div class="ph-card"><small>Client</small><b>Sample Client A</b><span class="chip">Livelihood aid</span></div>
+                <div class="timeline">
+                  <div class="t done"><i></i><span>Submitted</span></div>
+                  <div class="t done"><i></i><span>Reviewed &amp; routed</span></div>
+                  <div class="t now"><i></i><span>Assessment</span></div>
+                  <div class="t"><i></i><span>Approval</span></div>
+                  <div class="t"><i></i><span>Delivered</span></div>
+                </div>
+                <div class="ph-btn">Record decision</div>
+              </div>
+            </div>
+            <div class="phone back" aria-label="Mockup: reports screen with sample numbers">
+              <div class="ph-head amber">
+                <small>M&amp;E Officer</small>
+                <b>Monthly report</b>
+              </div>
+              <div class="ph-body">
+                <div class="bars" aria-hidden="true">
+                  <span style="--h:55%"></span><span style="--h:80%"></span><span style="--h:40%"></span><span style="--h:95%"></span><span style="--h:65%"></span>
+                </div>
+                <div class="ph-row"><span>Open requests</span><b>24</b></div>
+                <div class="ph-row"><span>Delivered</span><b>61</b></div>
+                <div class="ph-row"><span>Avg. days</span><b>4.2</b></div>
+                <p class="mock-note">Sample numbers</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="launch">
+          <p class="eyebrow">Launch day · November 2026</p>
+          <div class="launch-grid">
+            <figure>
+              <button class="shot" data-full="assets/img/unlad-launch.webp"><img src="assets/img/unlad-launch.webp" alt="Joemar with the municipal team on stage at the official UNLAD launch" loading="lazy"></button>
+              <figcaption>Official launch with the municipal team</figcaption>
+            </figure>
+            <figure>
+              <button class="shot" data-full="assets/img/unlad-dashboard.webp"><img src="assets/img/unlad-dashboard.webp" alt="Joemar beside the UNLAD public statistics screen at the launch" loading="lazy"></button>
+              <figcaption>Presenting the public statistics screen (totals only, no personal data)</figcaption>
+            </figure>
+            <figure>
+              <button class="shot" data-full="assets/img/unlad-team.webp"><img src="assets/img/unlad-team.webp" alt="Joemar with the development team at the event's innovation corner" loading="lazy"></button>
+              <figcaption>With the team at the innovation corner</figcaption>
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <!-- SurvivALL -->
+      <article class="project glass reveal flip">
+        <div class="project-info">
+          <div class="tags"><span class="tag tag-client">Client project</span><span class="tag">Web game</span></div>
+          <h3>SurvivALL</h3>
+          <p class="sub">Disaster-preparedness game for a thesis team</p>
+          <p>A 2D side-scrolling game that teaches students what to do in a <strong>flood, fire, earthquake and volcanic eruption</strong>. Players collect emergency items, escape the hazard and finish with a quiz. Set on a lakeside town map with original pixel art.</p>
+          <ul class="results">
+            <li>Handled the full client process: quote, feasibility, scope and change requests</li>
+            <li>Plays on phones and laptops, and works offline once installed</li>
+            <li>Respects "reduce motion" settings for players sensitive to shaking</li>
+          </ul>
+          <p class="tech">Phaser 3 · JavaScript · Vite · PWA</p>
+          <div class="links">
+            <a class="btn btn-sm" href="https://joemargalang2-afk.github.io/survivall_demo/" target="_blank" rel="noopener"><svg class="ico ico-sm" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg> Play the demo</a>
+            <a class="btn btn-sm btn-ghost" href="https://github.com/joemargalang2-afk/survivall_demo" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <div class="project-media">
+          <div class="gallery g-sv">
+            <button class="shot big" data-full="assets/img/sv-flood.webp"><img src="assets/img/sv-flood.webp" alt="Flood level loading screen: a rainy, flooded street at night" loading="lazy"></button>
+            <button class="shot" data-full="assets/img/sv-fire.webp"><img src="assets/img/sv-fire.webp" alt="Fire level: a burning building with fire trucks" loading="lazy"></button>
+            <button class="shot" data-full="assets/img/sv-earthquake.webp"><img src="assets/img/sv-earthquake.webp" alt="Earthquake level: a cracked school building" loading="lazy"></button>
+            <button class="shot" data-full="assets/img/sv-taal.webp"><img src="assets/img/sv-taal.webp" alt="Volcano level: a volcano island at sunset" loading="lazy"></button>
+            <button class="shot" data-full="assets/img/sv-map.webp"><img src="assets/img/sv-map.webp" alt="Pixel-art town map by the lake" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Mix and Match -->
+      <article class="project glass reveal">
+        <div class="project-info">
+          <div class="tags"><span class="tag tag-client">Client project</span><span class="tag">Web app &amp; game</span></div>
+          <h3>Mix and Match</h3>
+          <p class="sub">Science learning game for a school's science department</p>
+          <p>The school's paper "pocket board" activity, turned into an online game. Students match each science term with its definition and picture, while teachers run classes, build their own card decks and track results.</p>
+          <ul class="results">
+            <li>92 science cards across 4 subjects and 3 grade levels</li>
+            <li>XP, badges, streaks, daily challenge and leaderboards</li>
+            <li>Teacher dashboard: class codes, custom cards, assignments, results</li>
+          </ul>
+          <p class="tech">React 19 · TypeScript · Tailwind · Framer Motion · Supabase</p>
+        </div>
+        <div class="project-media">
+          <div class="gallery g-mm">
+            <button class="shot big" data-full="assets/img/mm-board.webp"><img src="assets/img/mm-board.webp" alt="Game board with science terms, definitions and pictures" loading="lazy"></button>
+            <button class="shot" data-full="assets/img/mm-home.webp"><img src="assets/img/mm-home.webp" alt="Mix and Match home screen" loading="lazy"></button>
+            <button class="shot" data-full="assets/img/mm-teacher.webp"><img src="assets/img/mm-teacher.webp" alt="Teacher dashboard with a class list" loading="lazy"></button>
+            <button class="shot tall" data-full="assets/img/mm-phone.webp"><img src="assets/img/mm-phone.webp" alt="The game on a phone" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <!-- EduCraft -->
+      <article class="project glass reveal flip">
+        <div class="project-info">
+          <div class="tags"><span class="tag tag-client">On Google Play</span><span class="tag">Capstone</span><span class="tag">Android app · AI</span></div>
+          <h3>EduCraft</h3>
+          <p class="sub">AI assistant that helps student teachers make lessons</p>
+          <p>Pick a material type, attach a textbook chapter if you want, and the AI drafts an outline you approve. Then it writes the slides and speaker notes, and you export a real <strong>PowerPoint file</strong>. Teachers keep everything in a library that works offline and share it in a moderated community hub.</p>
+          <ul class="results">
+            <li>AI generation with Gemini, with a human approval step</li>
+            <li>Offline library with automatic sync and version history</li>
+            <li>Community hub with reviews, ratings and moderation</li>
+          </ul>
+          <p class="tech">Flutter · Firebase · Gemini AI · Cloudflare Workers</p>
+          <div class="links">
+            <a class="btn btn-sm" href="https://play.google.com/store/apps/details?id=com.galangdelacruz.educraft" target="_blank" rel="noopener"><svg class="ico ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3"/><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/></svg> Get it on Google Play</a>
+          </div>
+        </div>
+        <div class="project-media">
+          <div class="gallery g-phones">
+            <button class="shot" data-full="assets/img/ec-home.webp"><img src="assets/img/ec-home.webp" alt="EduCraft home screen with quick actions" loading="lazy"></button>
+            <button class="shot" data-full="assets/img/ec-creatematerial.webp"><img src="assets/img/ec-creatematerial.webp" alt="Choosing an AI template: presentation, lesson plan, worksheet" loading="lazy"></button>
+            <button class="shot" data-full="assets/img/ec-library.webp"><img src="assets/img/ec-library.webp" alt="Personal library of teaching materials" loading="lazy"></button>
+            <button class="shot" data-full="assets/img/ec-community.webp"><img src="assets/img/ec-community.webp" alt="Community hub with featured quiz" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+
+      <!-- BuffaloShelf -->
+      <article class="project glass reveal">
+        <div class="project-info">
+          <div class="tags"><span class="tag">Team project · 4 devs</span><span class="tag">Web platform</span></div>
+          <h3>BuffaloShelf</h3>
+          <p class="sub">Study-resource sharing for Laguna University</p>
+          <p>A student-only platform for sharing reviewers and notes. Accounts are verified with school ID, posts are ranked by peer votes that need a reason, and contributors climb an anonymous leaderboard.</p>
+          <ul class="results">
+            <li>Identity verification and an admin moderation panel</li>
+            <li>Automated tests run on every push (GitHub Actions)</li>
+            <li>Deployed live, installable as an app on phones</li>
+          </ul>
+          <p class="tech">React · Tailwind · PHP 8 REST API · MySQL</p>
+          <div class="links">
+            <a class="btn btn-sm btn-ghost" href="https://buffaloshelf.wuaze.com/" target="_blank" rel="noopener">Visit site</a>
+          </div>
+        </div>
+        <div class="project-media">
+          <div class="gallery g-mm">
+            <button class="shot big" data-full="assets/img/bs-home.webp"><img src="assets/img/bs-home.webp" alt="BuffaloShelf home feed on desktop" loading="lazy"></button>
+            <button class="shot wide" data-full="assets/img/bs-leaderboard.webp"><img src="assets/img/bs-leaderboard.webp" alt="Contributor leaderboard" loading="lazy"></button>
+            <button class="shot tall" data-full="assets/img/bs-phone.webp"><img src="assets/img/bs-phone.webp" alt="BuffaloShelf on a phone" loading="lazy"></button>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">What I can build for you</p>
+        <h2>Services</h2>
+      </div>
+      <div class="cards">
+        <div class="card glass reveal">
+          <div class="icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2"/><path d="M12 18h.01"/></svg></div>
+          <h3>Mobile apps</h3>
+          <p>Android apps that work offline, sync to the cloud and handle different user roles.</p>
+        </div>
+        <div class="card glass reveal">
+          <div class="icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg></div>
+          <h3>Web apps</h3>
+          <p>Dashboards, portals and platforms with sign-in, databases and admin tools.</p>
+        </div>
+        <div class="card glass reveal">
+          <div class="icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><path d="M17.32 5H6.68a4 4 0 0 0-3.98 3.59C2.6 9.42 2 14.46 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.41-1.41A2 2 0 0 1 9.83 16h4.34a2 2 0 0 1 1.41.59L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.55-.6-6.58-.69-7.26A4 4 0 0 0 17.32 5z"/></svg></div>
+          <h3>Educational games</h3>
+          <p>Browser games for phones and laptops, with quizzes, scores and teacher tools.</p>
+        </div>
+        <div class="card glass reveal">
+          <div class="icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></svg></div>
+          <h3>AI features</h3>
+          <p>Add AI writing, summaries or content generation to an app, with people still in control.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">How I work</p>
+        <h2>Clear steps, no surprises</h2>
+      </div>
+      <ol class="process">
+        <li class="glass reveal"><span>01</span><h3>Quote &amp; scope</h3><p>A written quote that says exactly what's included, the price and the timeline.</p></li>
+        <li class="glass reveal"><span>02</span><h3>Requirements</h3><p>We agree on every feature in plain language before I start building.</p></li>
+        <li class="glass reveal"><span>03</span><h3>Weekly builds</h3><p>You get a working version to try every week, so you see progress early.</p></li>
+        <li class="glass reveal"><span>04</span><h3>Testing</h3><p>Every release is tested and recorded, so problems are caught before your users see them.</p></li>
+        <li class="glass reveal"><span>05</span><h3>Handover</h3><p>A user manual, setup guide and source code, so you're never stuck.</p></li>
+      </ol>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="about glass reveal">
+        <img class="about-avatar" src="assets/img/profile.webp" alt="Joemar Galang" width="140" height="140" loading="lazy">
+        <div>
+          <p class="eyebrow">About me</p>
+          <h2>Student developer, working like a professional</h2>
+          <p>I'm a 3rd-year Computer Science student at Laguna University. I like building software that solves a real problem for real people, whether that's a government office tracking aid, a teacher running a class, or students learning what to do in a disaster.</p>
+          <p>I care about the parts clients don't always see: every project I deliver comes with written requirements, test reports and a guide that anyone can follow.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="contact glass reveal">
+        <h2>Have a project in mind?</h2>
+        <p>Tell me what you need. I'll reply with questions, a plan and a quote.</p>
+        <a class="btn btn-lg" href="mailto:joemargalang2@gmail.com?subject=Project%20inquiry">joemargalang2@gmail.com</a>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/galang-joemar-b51151378/" target="_blank" rel="noopener" class="glass-soft">LinkedIn</a>
+          <a href="https://github.com/joemargalang2-afk" target="_blank" rel="noopener" class="glass-soft">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Joemar Galang · Built by hand with HTML, CSS &amp; JS</p>
+  </footer>
+
+  <!-- Image viewer -->
+  <dialog class="lightbox" aria-label="Image viewer">
+    <button class="lb-close" aria-label="Close"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <img alt="">
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
