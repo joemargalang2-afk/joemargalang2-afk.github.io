@@ -14,9 +14,12 @@
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Colourful background blobs: glass needs something behind it to blur -->
+  <!-- Background: blue glow, moving grid, data network and scan line -->
   <div class="bg" aria-hidden="true">
     <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><span class="blob b4"></span>
+    <div class="grid-bg"></div>
+    <canvas id="net"></canvas>
+    <div class="scan"></div>
   </div>
 
   <header class="nav glass">
@@ -40,8 +43,9 @@
     <section class="hero">
       <div class="hero-text reveal">
         <p class="pill glass"><span class="dot"></span> Available for freelance projects</p>
+        <p class="term" aria-hidden="true"><span class="prompt">&gt;</span><span id="typed"></span><span class="cursor"></span></p>
         <h1>I build <span class="grad">apps</span> and <span class="grad">games</span> for real clients.</h1>
-        <p class="lead">Hi, I'm <strong>Joemar Galang</strong>, a full-stack and mobile developer from Laguna, Philippines. I've built a government case-management app, a disaster-preparedness game and classroom tools that schools actually use.</p>
+        <p class="lead">Hi, I'm <strong>Joemar Galang</strong>, a full-stack and mobile developer and Computer Science student majoring in Data Science, from Laguna, Philippines. I've built a government case-management app, a disaster-preparedness game and classroom tools that schools actually use.</p>
         <div class="cta">
           <a href="#work" class="btn">See my work</a>
           <a href="#contact" class="btn btn-ghost">Let's talk</a>
