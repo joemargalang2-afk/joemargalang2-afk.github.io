@@ -227,7 +227,7 @@ h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); font-weight: 800; margin-bottom: 20p
 .mock-note { font-size: 0.68rem; text-align: center; color: var(--muted); font-style: italic; }
 
 /* ===== Services ===== */
-.cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 18px; }
 .card { padding: 26px; transition: transform 0.3s, background 0.3s; }
 .card:hover { transform: translateY(-6px); background: var(--glass-strong); }
 .icon { width: 52px; height: 52px; display: grid; place-items: center; border-radius: 14px; background: rgba(139,123,255,0.14); border: 1px solid rgba(139,123,255,0.3); color: #c9c1ff; margin-bottom: 16px; }
@@ -341,3 +341,16 @@ img.avatar, img.about-avatar { object-fit: cover; padding: 0; border: 2px solid 
 @media (max-width: 720px) {
   .launch-grid { grid-template-columns: 1fr; }
 }
+
+/* ===== Project story: problem, built, impact ===== */
+.story { display: grid; gap: 14px; margin: 4px 0 18px; }
+.beat { padding-left: 16px; border-left: 2px solid rgba(255,255,255,0.12); }
+.beat:last-child { border-left-color: var(--accent-2); }
+.beat-label {
+  display: block; margin-bottom: 2px;
+  font-family: "JetBrains Mono", monospace; font-size: 0.72rem;
+  text-transform: uppercase; letter-spacing: 1.5px; color: var(--accent-3);
+}
+.beat:last-child .beat-label { color: var(--accent-2); }
+.beat p { color: var(--muted); }
+.beat .results { margin: 6px 0 0; }
